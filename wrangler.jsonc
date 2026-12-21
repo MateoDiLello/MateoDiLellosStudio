@@ -1,7 +1,7 @@
 {
-  "name": "mateodilellos-studio",
+  "name": "mateodilellosstudio",
   "compatibility_date": "2026-12-20",
   "assets": {
-    "directory": "."
+    "directory": "./Web/Page"
   }
 }
